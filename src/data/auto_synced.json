@@ -1,6 +1,12 @@
 {
   "posts": [
     {
+      "title": "Every Step From Scratch: What a Multi-Turn Agent Really Pays For",
+      "summary": "It’s the harness, not the model. An illustrated look at the hidden costs inside production agents.",
+      "date": "2026-12-14",
+      "url": "https://harkanwalbedi.medium.com/every-step-from-scratch-what-a-multi-turn-agent-really-pays-for-d94e7fedff1f"
+    },
+    {
       "title": "Inside System 1 Models",
       "summary": "How a transformer stops writing text and starts providing calibrated decisions .",
       "date": "2026-10-29",
